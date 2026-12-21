@@ -1,0 +1,10 @@
+{
+  "name": "taiwan-ubn-line-2026-toolkit",
+  "version": "1.0.0",
+  "description": "Zero-dependency TypeScript toolkit for Taiwan 8-digit UBN (統一編號 2023 MoF rules), 5% VAT quotes, and LINE Official Account Nov 2026 Taiwan broadcast pricing.",
+  "type": "module",
+  "main": "src/index.ts",
+  "license": "MIT",
+  "homepage": "https://kegrid.com/calculator",
+  "keywords": ["taiwan", "ubn", "統一編號", "line-official-account", "line-messaging-api", "taiwan-vat", "crm"]
+}
